@@ -47,23 +47,22 @@ npm i -D drizzle-kit@rc tsx
 npx skills add https://github.com/shadcn-ui/ui --skill shadcn
 npx skills add https://github.com/clerk/skills --skill clerk-nextjs-patterns
 
+----------------
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_YnJ********Y2NvdW50cy5kZXYk
 CLERK_SECRET_KEY=sk_test_XNfYQRN*******VChjpCi5M3GOTEo
 DATABASE_URL=postgresql://neondb_owner:npg_A*****uBNo@ep-flat-mou**oler.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
-
-
+--------------
 
 create a new instructions file targeting the ui in this app. all of the ui in this app should be built with shadcn ui components, no custom components should be created unless absolutely neccessary.refer the the shadcn skill on up to date information on how to use shadcn in this app
 
-
 create a new instructions file for auth in this app. all of the ui in this app should be handled via clerk, auth should not be handled any other way, refer the the clerk nextjs skill any time clerk related code is needed to be generated for this app
-
 
 create a new instructions file for data fetching in this app , data fetching should be done via helper functions that live in the /data directory, these helper functions must be called from server components, the helper functions essentially wrap drizzle orm db queries, drizzle or raw sql should not be used directly within the server components
 
 create a new instructions file for data mutations in this app, data mutations should only be done via server actions, server actions must have strict types for arguments passed to them (ie do not use FormData type), server actions must be called viaclient components and should call helper functions to interact with the database that live in the /data directory,these helper functions should wrap drizzle orm db queries. server actions should never run raw sql or interact with drizzle directly. any data passed to server actions should be validated via zod
 
 
+build out the landing page
 
 
 
