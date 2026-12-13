@@ -1,0 +1,67 @@
+This is a static HTML project called Bucks2Bar. We need a UI that displays income and expense inputs for Jan - Dec. The UI should contain 2 tabs, "Data", and "Chart". The chart tab should display a bar chart using the income and expense values entered in the data tab. The currency should be INR. Help me plan and build this project, including suggesting suitable UI and chart libraries.this project should have only one index.html and script.js file.
+
+create a function that returns random income and expense data for month january to december
+
+generate appropriate code to replace the placeholder comments in the code below, return the full code block
+
+def monthly_random_finances():
+# return and array of object for months jan - dec
+# each month must have an income and expense value that is randomly generated
+# each value must be between 10 and 5000
+    return ""
+
+
+if __name__ == "__main__":
+    monthly_random_finances()
+
+
+Agent- interactive
+help me create a new generic agent instructions file
+
+
+add a download button above the charts in the index.html that downloads the chart as png
+
+above the data and chart tabs in render a username input which must contain atleast one uppercase letter , one number, one special character and must be at least five characters long, underneath this input render a submit button
+
+set up unit tests to test the javascript in this project , specifically the username validation logic
+
+
+Create a password strength checker
+Create a function that accepts a password as a string and performs relevant checks on that string to determine the strength of the password.
+
+
+Password strength checker
+should have 3 levels of stregth - weak, medium and strong
+implement appropriate rules for each level of strength
+
+
+generate appropriate code to replace the placeholder comments in the code below, return the full code block
+
+npx create-next-app@latest
+npx shadcn@latest init -t next
+npm install @clerk/nextjs
+
+npm i drizzle-orm@rc @neondatabase/serverless dotenv
+npm i -D drizzle-kit@rc tsx
+
+npx skills add https://github.com/shadcn-ui/ui --skill shadcn
+npx skills add https://github.com/clerk/skills --skill clerk-nextjs-patterns
+
+create a new instructions file targeting the ui in this app. all of the ui in this app should be built with shadcn ui components, no custom components should be created unless absolutely neccessary.refer the the shadcn skill on up to date information on how to use shadcn in this app
+
+
+create a new instructions file for auth in this app. all of the ui in this app should be handled via clerk, auth should not be handled any other way, refer the the clerk nextjs skill any time clerk related code is needed to be generated for this app
+
+
+create a new instructions file for data fetching in this app , data fetching should be done via helper functions that live in the /data directory, these helper functions must be called from server components, the helper functions essentially wrap drizzle orm db queries, drizzle or raw sql should not be used directly within the server components
+
+create a new instructions file for data mutations in this app, data mutations should only be done via server actions, server actions must have strict types for arguments passed to them (ie do not use FormData type), server actions must be called viaclient components and should call helper functions to interact with the database that live in the /data directory,these helper functions should wrap drizzle orm db queries. server actions should never run raw sql or interact with drizzle directly. any data passed to server actions should be validated via zod
+
+
+
+
+
+
+
+
+
