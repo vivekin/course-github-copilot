@@ -47,6 +47,12 @@ npm i -D drizzle-kit@rc tsx
 npx skills add https://github.com/shadcn-ui/ui --skill shadcn
 npx skills add https://github.com/clerk/skills --skill clerk-nextjs-patterns
 
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_YnJ********Y2NvdW50cy5kZXYk
+CLERK_SECRET_KEY=sk_test_XNfYQRN*******VChjpCi5M3GOTEo
+DATABASE_URL=postgresql://neondb_owner:npg_A*****uBNo@ep-flat-mou**oler.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+
+
+
 create a new instructions file targeting the ui in this app. all of the ui in this app should be built with shadcn ui components, no custom components should be created unless absolutely neccessary.refer the the shadcn skill on up to date information on how to use shadcn in this app
 
 
