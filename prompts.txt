@@ -64,8 +64,33 @@ create a new instructions file for data mutations in this app, data mutations sh
 
 build out the landing page
 
+design a database schema for me in the @schema.ts file. we need appropriate tables to handle a basic link shortener application
 
 
+npx drizzle-kit generate
+npx drizzle-kit push
+
+https://neon.com/docs/ai/neon-mcp-server
+
+clerk
+project > user > configure > user & authentication
+disable verify at sign up
+
+
+test@test.com
+Test@12345test123
+user_3NPvHmj1P6S4ghtPICI4kal2A1S
+
+generate some dummy data for user id user_3NPvHmj1P6S4ghtPICI4kal2A1S
+display the dummy data inline in this chat window, dont do anything with this data just yet, just display it to me
+
+insert this data in to link-shortener-project database using neon mcp
+
+the sign-in and sign-up buttons via clerk should be done via a modal. Also add a light/dark mode toggle.
+
+build out the dashboard page at /dashboard.It should display a list of links belonging to the currently logged in user.also implement, creating, updating and deleting links.
+
+implement the redirect functionality that redirects a shortened URL to its associated target. use a Next.js root handler for this.
 
 
 
