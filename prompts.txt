@@ -163,3 +163,14 @@ organiser.sh
 # once all file types have been assigned a destination directory,organize and move all files into their appropriate directories.
 
 Copilot Customisations > Browse 
+
+
+this is a Wordle game clone.
+the user gets six tries to guess the five-letter word.
+If the user gets a letter in the correct place, highlight that letter in green.
+If the user's guess contains a correct letter, but it's not in the correct position, highlight that letter in yellow.
+generate 50 five-letter words and choose one at random when starting the game.
+
+
+replace the comments in this Python script with appropriate code.
+Return your answer in line in this chat.
