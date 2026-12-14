@@ -93,5 +93,73 @@ build out the dashboard page at /dashboard.It should display a list of links bel
 implement the redirect functionality that redirects a shortened URL to its associated target. use a Next.js root handler for this.
 
 
+Github copilot app
+Automations
+local automation, cloud automation
+
+audit all npm packages for any available patch versions and update those packages with those versions where neccessary. Run this at 10:30AM on weekdays
 
 
+Custom agents
+
+Customisations settings > Agent > Workspace\User +
+
+workspace custom agent
+.github/agents
+
+we can define custom behaviour, add/restrict tools, add custom configurations
+
+similar to ask mode, code generated should be returned inline within the chat window
+Inline.agent.md
+
+or create using copilot
+Create a new custom agent
+return code generations inline within the chat window and not modify any files on our local machine
+this agent should have access to no tools
+
+Subagents
+
+generate a code for simple password strength checker using python
+
+custom agents,custom agent skills
+sub-agents,parallel agents
+
+Create a new custom agent
+security-issue-fixer
+given a security issue, fix this issue and report back with a summary of the fix.
+tools: ['*']
+tools: []
+model: claude-sonnet-5.5
+reasoning-effort: xhigh
+user-invocable: false
+
+
+
+.agents/skills
+.github/skills
+Create a new custom agent skill
+security-auditer
+This is a security-auditor skill that should trigger whenever the user requests a security audit or to analyze the code base for any security vulnerabilities.
+The skill should scan the entire code base for any security issues and collect a list of these issues.
+For each issue in this list, fire off a security-issue-fixer sub-agent in parallel.
+
+
+we can also set user-invocable: false in skills.md file
+
+can invoke skill directly in prompt using /security-auditer
+
+run a security audit on the codebase
+
+multi agent orchestration
+why use Subagents - main agent context remains cleaner and dont get polluted
+sub tasks finish faster
+
+
+organiser.sh
+# find all the unique file types in the "files" directory.
+# for each file type found, give the user the option where files with this file type should be moved to.
+# The user should be able to choose from a list of existing subdirectories(if any), in the "files" directory.
+# They should also have the option to create a new directory for that file type.
+# once all file types have been assigned a destination directory,organize and move all files into their appropriate directories.
+
+Copilot Customisations > Browse 
